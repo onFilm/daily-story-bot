@@ -6110,5 +6110,37 @@
       "answer": "A keyboard",
       "explanation": "A computer keyboard has keys to type with, a space bar, and it helps you write words on a screen!"
     }
+  },
+  {
+    "date": "2026-11-22T15:02:46.584Z",
+    "theme": "the power of a positive attitude",
+    "story": "Barnaby the Bear woke up feeling extra bouncy! Today was the Great Forest Picnic, and he had a very important job: carrying the giant jar of honey. But oh no! As Barnaby skipped through the meadow, his foot caught on a bumpy root. Boing! He tripped, and the honey jar went flying—but don't worry, it landed safely in a patch of soft clover! 🍀 Barnaby looked at his messy fur, covered in honey, and started to giggle. 'Well,' he thought, 'now I am a sweet-smelling bear!' Instead of being grumpy, he decided to see the fun side. When he arrived at the party, all his friends thought his sticky, honey-covered ears were the funniest thing ever. They laughed and shared the honey, having the best picnic in history! Barnaby learned that if you stay cheerful, even a clumsy mistake can turn into a silly, happy memory. 🐻🍯✨",
+    "moral": "A positive attitude is like magic—it can turn a bad moment into a sunny, happy one! ☀️😊",
+    "vocabulary": [
+      {
+        "word": "Clumsy",
+        "meaning": "When someone moves in a way that is not careful or graceful, often bumping into things."
+      },
+      {
+        "word": "Cheerful",
+        "meaning": "Feeling happy and showing it in your mood or smile."
+      },
+      {
+        "word": "Important",
+        "meaning": "Something that has a lot of value or needs extra attention."
+      },
+      {
+        "word": "Memory",
+        "meaning": "Something you remember or keep in your mind from the past."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have a face but no eyes, and I have hands but no arms. I keep moving, but I never go anywhere. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A clock",
+      "explanation": "A clock has a face with numbers and hands that move to tell time, but it stays hanging on the wall!"
+    }
   }
 ]
