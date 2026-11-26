@@ -6142,5 +6142,37 @@
       "answer": "A clock",
       "explanation": "A clock has a face with numbers and hands that move to tell time, but it stays hanging on the wall!"
     }
+  },
+  {
+    "date": "2026-11-26T17:33:34.755Z",
+    "theme": "empathy and kindness",
+    "story": "Barnaby the Bear was not your average bear. Instead of eating honey, he loved baking banana muffins! 🧁 One morning, Barnaby decided to have a picnic. He spent hours making the perfect muffins, but as he carried them to the park, he tripped over a silly dandelion! POP! His basket flipped, and all his muffins rolled into the pond. Barnaby felt very dejected. 😔 Just then, Sally the Squirrel hopped by. She saw Barnaby’s sad face and immediately scurried off. A few minutes later, she returned with a bunch of colorful wildflowers she had gathered. 'Don't worry, Barnaby!' she chirped. 'Your muffins are gone, but these flowers will make your table look beautiful!' Barnaby felt a warm glow in his heart. 🌸 Even though he had no treats, he realized that Sally’s gesture was much sweeter than any muffin. They spent the afternoon making flower crowns and giggling at a frog who kept trying to wear one as a hat! 🐸 It was the best picnic ever.",
+    "moral": "When things go wrong, kindness from a friend makes everything better! 💖 Always look for ways to help others smile.",
+    "vocabulary": [
+      {
+        "word": "Dejected",
+        "meaning": "Feeling sad or discouraged."
+      },
+      {
+        "word": "Scurried",
+        "meaning": "Moved quickly with short, quick steps."
+      },
+      {
+        "word": "Gesture",
+        "meaning": "An action done to show kindness or feelings."
+      },
+      {
+        "word": "Beautiful",
+        "meaning": "Very pleasing to look at."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I am tall when I am young, and I am short when I am old. I glow with life, but I have no breath. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A candle",
+      "explanation": "A candle is long when you first light it, but as it burns down to give light, it gets shorter and shorter until it disappears!"
+    }
   }
 ]
