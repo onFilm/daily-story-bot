@@ -6242,5 +6242,37 @@
       "answer": "A water bottle",
       "explanation": "A bottle has a long neck where the lid (cap) goes, and it holds water to keep you hydrated!"
     }
+  },
+  {
+    "date": "2026-11-29T16:00:27.134Z",
+    "theme": "discovering your passion",
+    "story": "Barnaby the Bear was not like the other bears. While his friends loved fishing for salmon, Barnaby loved... juggling pinecones! 🌲🤹‍♂️ He tried to juggle while standing on a log, but he wobbled like a bowl of jelly. He tried juggling while hanging upside down, but he just ended up with a pinecone in his ear! 🐻😂 'Maybe I am just a clumsy bear,' he sighed. But Barnaby felt a spark of curiosity. He watched the birds fly and decided to try something new. He dipped his paws in colorful berry juice and started painting patterns on the cave wall. 🎨 It was messy, it was vibrant, and it was perfect! The other bears cheered. Barnaby had discovered his passion: he was an artist! He realized that even if you aren't great at the first thing you try, you just have to keep searching for what makes your heart hum with joy. 🌟✨",
+    "moral": "Finding your passion is like a treasure hunt—keep exploring until you find what makes you truly happy! 💖🌈",
+    "vocabulary": [
+      {
+        "word": "Curiosity",
+        "meaning": "A strong desire to learn or know about something."
+      },
+      {
+        "word": "Vibrant",
+        "meaning": "Bright, full of life, and colorful."
+      },
+      {
+        "word": "Passion",
+        "meaning": "A strong feeling of excitement and love for doing something."
+      },
+      {
+        "word": "Clumsy",
+        "meaning": "Moving in a way that is not graceful or steady."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have keys, but no locks. I have a space, but no room. You can allow me to enter, but you can never leave. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A keyboard",
+      "explanation": "A computer keyboard has keys to press, a space bar for spaces, and an 'Enter' key, but you don't actually walk into it!"
+    }
   }
 ]
