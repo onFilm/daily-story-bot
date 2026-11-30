@@ -6274,5 +6274,37 @@
       "answer": "A keyboard",
       "explanation": "A computer keyboard has keys to press, a space bar for spaces, and an 'Enter' key, but you don't actually walk into it!"
     }
+  },
+  {
+    "date": "2026-11-30T19:56:40.533Z",
+    "theme": "digital balance and outdoor adventures",
+    "story": "Barnaby the Bear had a super shiny tablet that he loved very much. 🐻 He played 'Berry Jump' every day until his eyes felt like two sleepy raisins. One sunny morning, Barnaby tried to play his game while walking in the forest, but—THUMP! He accidentally bumped into a very ticklish oak tree! 🌳 The tree giggled, and Barnaby dropped his tablet into a pile of fluffy autumn leaves. He spent all day looking for it, but the forest was too exciting! He saw a squirrel dancing, a butterfly painting the air with its wings, and a river playing a melody over the rocks. 🦋 When Barnaby finally found his tablet, he noticed his battery was empty. He looked at the beautiful sunset and realized he hadn't missed his game at all! He decided to become an 'Adventure Scout,' trading his high scores for high trees and fresh air. From that day on, Barnaby kept his tablet for rainy days and his feet for forest paths. His life was much more vibrant! 🌟",
+    "moral": "Life is a grand adventure waiting to be explored, and sometimes the best games are the ones we play under the big, blue sky! 🌈✨",
+    "vocabulary": [
+      {
+        "word": "Vibrant",
+        "meaning": "Full of bright, exciting energy and color."
+      },
+      {
+        "word": "Adventure",
+        "meaning": "An exciting and fun experience or journey."
+      },
+      {
+        "word": "Melody",
+        "meaning": "A sweet or musical sound."
+      },
+      {
+        "word": "Explore",
+        "meaning": "To travel through a place to learn about it."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have a face but no eyes, and hands that move but cannot hold a thing. I help you know when it is time to play outside. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A clock",
+      "explanation": "A clock has a 'face' with numbers and 'hands' that spin around to tell us the time, but it doesn't have a body like we do!"
+    }
   }
 ]
