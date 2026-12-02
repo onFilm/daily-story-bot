@@ -6306,5 +6306,37 @@
       "answer": "A clock",
       "explanation": "A clock has a 'face' with numbers and 'hands' that spin around to tell us the time, but it doesn't have a body like we do!"
     }
+  },
+  {
+    "date": "2026-12-02T03:57:32.549Z",
+    "theme": "empathy and kindness",
+    "story": "Barnaby the Bear had a very big problem. He tried to bake a blueberry pie for his best friend, Squeaky the Squirrel, but he accidentally used salt instead of sugar! 🥧 When Squeaky took a bite, his face turned into a silly, puckered-up frown. Barnaby felt terrible! He worried that Squeaky might be upset. But instead, Squeaky giggled and said, 'It tastes like the ocean, but I love that you tried to make me a treat!' Barnaby felt his heart swell with gratitude. He realized that being kind means noticing how someone feels. The next day, Barnaby helped Squeaky gather nuts for winter, making sure he was extra careful to be helpful and considerate. They spent the whole afternoon laughing and playing tag in the meadow! 🌳✨ Friendship is always sweeter when you put others first.",
+    "moral": "True kindness is about caring for others' feelings and being a supportive friend! 💖🌟",
+    "vocabulary": [
+      {
+        "word": "Considerate",
+        "meaning": "Thinking about how your actions make others feel."
+      },
+      {
+        "word": "Gratitude",
+        "meaning": "The happy feeling of being thankful."
+      },
+      {
+        "word": "Puckered",
+        "meaning": "When your lips tighten up, like when you eat something sour or salty."
+      },
+      {
+        "word": "Meadow",
+        "meaning": "A beautiful field filled with soft grass and flowers."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I am full of holes, yet I can still hold water. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A sponge",
+      "explanation": "A sponge has lots of tiny little gaps in it, but it is great at soaking up and holding onto liquid!"
+    }
   }
 ]
