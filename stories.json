@@ -6338,5 +6338,37 @@
       "answer": "A sponge",
       "explanation": "A sponge has lots of tiny little gaps in it, but it is great at soaking up and holding onto liquid!"
     }
+  },
+  {
+    "date": "2026-12-03T08:40:26.645Z",
+    "theme": "dealing with peer pressure",
+    "story": "Barnaby the Bear was a very talented artist, but he only liked painting pictures of purple clouds. ☁️ One day, his friend Sammy the Squirrel said, 'Barnaby, everyone is painting bright yellow suns today! You should paint a sun too, or you won't be cool.' Barnaby felt a little bit of pressure. He looked at his purple clouds and then at the yellow suns. He tried to paint a sun, but he accidentally made it look like a giant, grumpy banana! 🍌 The other animals giggled, but Barnaby felt silly. He realized he didn't want to paint a banana sun; he liked his clouds! 'Actually,' Barnaby said with a giggle, 'I think my purple clouds are much more fun!' He went back to his canvas and painted a cloud wearing a polka-dot hat. 🎩 Suddenly, all his friends wanted to learn how to paint hats on their clouds too! Barnaby learned that it is much better to be yourself than to just follow the crowd. 🎨✨",
+    "moral": "Always be true to yourself! Being your own unique self is the best way to shine bright. 🌟😊",
+    "vocabulary": [
+      {
+        "word": "Talented",
+        "meaning": "Being very good at doing something special."
+      },
+      {
+        "word": "Pressure",
+        "meaning": "When you feel like you must do something because others are doing it."
+      },
+      {
+        "word": "Unique",
+        "meaning": "One of a kind; special and different from everyone else."
+      },
+      {
+        "word": "Canvas",
+        "meaning": "A sturdy cloth used by artists to paint their pictures on."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have keys, but no locks. I have a space, but no room. You can enter, but you can never leave. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A keyboard",
+      "explanation": "A computer keyboard has keys to press, a space bar for gaps, and an 'Enter' button, but it isn't a room you can walk into!"
+    }
   }
 ]
