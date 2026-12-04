@@ -6370,5 +6370,37 @@
       "answer": "A keyboard",
       "explanation": "A computer keyboard has keys to press, a space bar for gaps, and an 'Enter' button, but it isn't a room you can walk into!"
     }
+  },
+  {
+    "date": "2026-12-04T15:39:52.178Z",
+    "theme": "discovering your passion",
+    "story": "Barnaby the Bear was a very busy fellow! 🐻 He tried everything to find his special talent. First, he tried painting, but he accidentally painted his own nose bright blue instead of the canvas! 🎨 Then, he tried juggling apples, but they all turned into applesauce when he dropped them on his toes! 🍎 Oops! Barnaby felt a bit silly, but he didn't give up. One afternoon, he found an old, dusty harmonica in the attic. He blew a tiny puff of air into it, and it made a funny, squeaky sound! Barnaby giggled. He tried again, and this time, he played a bouncy, happy tune. His forest friends gathered around, clapping and dancing to his music. Barnaby realized he didn't need to be perfect at everything; he just needed to find the thing that made his heart sing! 🎶 He became the forest’s official musical bear, and he was the happiest bear in the woods. 🌟",
+    "moral": "Trying new things is a wonderful adventure, and your unique passion is worth the wait! Never stop exploring who you are! ✨",
+    "vocabulary": [
+      {
+        "word": "Talent",
+        "meaning": "A natural skill or something you are very good at doing."
+      },
+      {
+        "word": "Canvas",
+        "meaning": "A strong piece of cloth that artists use for painting pictures."
+      },
+      {
+        "word": "Attic",
+        "meaning": "A room or space just below the roof of a house."
+      },
+      {
+        "word": "Harmonica",
+        "meaning": "A small musical instrument that you play by blowing air into it."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have a neck but no head, and I wear a cap but have no hair. I am filled with something to help you grow. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A bottle",
+      "explanation": "A bottle has a 'neck' (the top part), a 'cap' (the lid), and it holds liquids like milk or water to help you grow!"
+    }
   }
 ]
