@@ -6402,5 +6402,37 @@
       "answer": "A bottle",
       "explanation": "A bottle has a 'neck' (the top part), a 'cap' (the lid), and it holds liquids like milk or water to help you grow!"
     }
+  },
+  {
+    "date": "2026-12-05T16:05:29.144Z",
+    "theme": "empathy and kindness",
+    "story": "Barnaby the Bear had a very big problem. He tried to bake a blueberry pie, but he accidentally used salt instead of sugar! 🧂 When his friend Pip the Penguin came over to visit, Barnaby was worried. 'Oh no!' thought Barnaby. 'If I share this salty pie, Pip will think I am a bad baker!' But then, Barnaby remembered something important. Kindness means being honest and helping others feel good. He decided to tell Pip the truth. 'Pip, I made a mistake,' Barnaby said with a giggle. 'This pie is super salty!' Pip took a tiny bite, made a funny face, and they both started laughing so hard that they rolled on the floor! 🤣 Instead of being upset, Pip helped Barnaby bake a new, sweet pie. They were both compassionate friends who turned a silly kitchen disaster into a wonderful afternoon of teamwork. 🥧✨",
+    "moral": "Being honest and kind helps us turn mistakes into happy memories with our friends! 💖🌟",
+    "vocabulary": [
+      {
+        "word": "Compassionate",
+        "meaning": "Showing kindness and caring for how others feel."
+      },
+      {
+        "word": "Accidentally",
+        "meaning": "Doing something by mistake without meaning to."
+      },
+      {
+        "word": "Disaster",
+        "meaning": "A big, messy, or silly problem."
+      },
+      {
+        "word": "Honest",
+        "meaning": "Always telling the truth."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have many keys but cannot open a single door. I have a space, but no room to move. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A keyboard",
+      "explanation": "A computer keyboard has keys for typing and a 'space' bar, but it is not a key that opens a door and it doesn't have a room inside!"
+    }
   }
 ]
