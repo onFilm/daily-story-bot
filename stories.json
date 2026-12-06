@@ -6434,5 +6434,37 @@
       "answer": "A keyboard",
       "explanation": "A computer keyboard has keys for typing and a 'space' bar, but it is not a key that opens a door and it doesn't have a room inside!"
     }
+  },
+  {
+    "date": "2026-12-06T16:08:33.956Z",
+    "theme": "forgiving a friend",
+    "story": "Barnaby the Bear and Pip the Squirrel were best friends. One sunny afternoon, they decided to bake a giant blueberry muffin together! 🧁 But while they were mixing the batter, Pip got a little too excited. He did a happy dance and accidentally bumped Barnaby’s elbow. PLOP! The entire bowl of blue batter landed right on Barnaby’s fuzzy head! 🐻‍❄️ Barnaby looked like a giant, grumpy blueberry. At first, Barnaby felt quite flustered. He huffed and puffed, his ears turning bright pink. But then, Pip started giggling, and his giggle was so contagious that Barnaby couldn't help but chuckle too! 😆 'I am so sorry, Barnaby!' Pip squeaked, wiping a blue smudge off Barnaby’s nose. Barnaby realized that accidents happen, especially when you are having fun. He decided to be magnanimous and gave Pip a big, blueberry-covered bear hug. They spent the rest of the day washing off the blue mess and laughing until their tummies ached! 💙",
+    "moral": "True friendship is about letting go of little mistakes and choosing to laugh together instead of staying mad! ✨😊",
+    "vocabulary": [
+      {
+        "word": "Flustered",
+        "meaning": "Feeling a little bit upset, nervous, or confused."
+      },
+      {
+        "word": "Contagious",
+        "meaning": "When something spreads quickly, like a laugh or a smile."
+      },
+      {
+        "word": "Magnanimous",
+        "meaning": "Being very kind and generous, especially toward someone who made a mistake."
+      },
+      {
+        "word": "Accidentally",
+        "meaning": "Doing something without meaning to."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I am tall when I am young, and I am short when I am old. I glow with life, but I have no breath. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A candle",
+      "explanation": "When a candle is new, it is tall. As it burns down and melts away to give us light, it gets shorter and shorter!"
+    }
   }
 ]
