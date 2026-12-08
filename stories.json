@@ -6498,5 +6498,37 @@
       "answer": "An egg",
       "explanation": "You have to crack the shell to cook or eat the egg inside!"
     }
+  },
+  {
+    "date": "2026-12-08T19:18:03.897Z",
+    "theme": "self-acceptance and body positivity",
+    "story": "Barnaby the Bear was a very round, very fuzzy, and very happy bear. But one day, Barnaby looked at his reflection in the pond and sighed. 'I wish I had long, thin legs like a flamingo!' he thought. 🦩 He tried to walk on his tiptoes to look taller, but he accidentally tumbled into a pile of giggling blueberries. *Splat!* 🫐 Then, he tried to stretch his tummy by puffing out his chest like a brave rooster, but he just ended up looking like a furry balloon! 🎈 His best friend, Sally the Squirrel, scurried down from a tree. 'Barnaby, why are you acting like a yoga-stretching balloon?' she laughed. Barnaby explained he wanted to look different. Sally shook her head. 'But Barnaby, if you were thin, you couldn’t give the best bear hugs in the forest! And who would keep the blueberries warm and cozy in your tummy during winter?' Barnaby realized she was right. He wiggled his round ears and did a happy dance. He was a perfect Barnaby-sized bear, and that was exactly how he was meant to be! 🐻✨",
+    "moral": "You are special just the way you are! Loving yourself is the best way to be happy. 🌟😊",
+    "vocabulary": [
+      {
+        "word": "Reflection",
+        "meaning": "The image you see when you look in a mirror or water."
+      },
+      {
+        "word": "Accidentally",
+        "meaning": "When something happens without you planning it."
+      },
+      {
+        "word": "Realized",
+        "meaning": "To suddenly understand or know something clearly."
+      },
+      {
+        "word": "Perfect",
+        "meaning": "Exactly right; having no need to be changed."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have keys, but no locks. I have a space, but no room. You can enter, but never leave. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A keyboard",
+      "explanation": "A computer keyboard has 'keys' for letters, a 'space' bar, and an 'enter' key, but it isn't a house!"
+    }
   }
 ]
