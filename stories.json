@@ -6530,5 +6530,37 @@
       "answer": "A keyboard",
       "explanation": "A computer keyboard has 'keys' for letters, a 'space' bar, and an 'enter' key, but it isn't a house!"
     }
+  },
+  {
+    "date": "2026-12-09T22:02:36.306Z",
+    "theme": "the importance of listening",
+    "story": "Barnaby the Bear had big ears, but he didn't like to use them for listening! 🐻 Barnaby loved to talk, chatter, and hum songs about honey all day long. One sunny Tuesday, his friend Oliver the Owl tried to tell him, 'Barnaby, please don't walk near the sticky berry bushes, they are very messy!' But Barnaby was too busy singing, 'Honey, honey, yummy in my tummy!' 🍯 He walked right into the middle of the bushes. Suddenly—SQUISH! POP! Barnaby was covered from his nose to his toes in purple berry juice. He looked like a giant, fuzzy grape! 🍇 Oliver landed on a branch and giggled. 'I tried to warn you, Barnaby!' Barnaby looked at his purple paws and started laughing too. 'Wow, I guess my ears are for more than just looking cute!' he chuckled. From that day on, Barnaby made sure to stop, look, and listen whenever his friends had something to say. 👂✨",
+    "moral": "Listening helps us learn new things and keeps us out of sticky situations! 🌟👂",
+    "vocabulary": [
+      {
+        "word": "Chatter",
+        "meaning": "To talk quickly and for a long time about unimportant things."
+      },
+      {
+        "word": "Sticky",
+        "meaning": "Something that gets stuck to things easily, like glue or syrup."
+      },
+      {
+        "word": "Warn",
+        "meaning": "To tell someone about a possible danger so they can be careful."
+      },
+      {
+        "word": "Suddenly",
+        "meaning": "Happening very quickly and without warning."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I am full of holes, yet I can hold water. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A sponge",
+      "explanation": "A sponge has many tiny holes, but because of the material it is made of, it can soak up and hold lots of water!"
+    }
   }
 ]
