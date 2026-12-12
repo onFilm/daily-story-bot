@@ -6626,5 +6626,37 @@
       "answer": "A keyboard",
       "explanation": "A computer keyboard has 'keys' and a 'space bar,' and you can 'enter' data, but you can't walk inside it like a real room!"
     }
+  },
+  {
+    "date": "2026-12-12T22:54:42.067Z",
+    "theme": "standing up to bullies",
+    "story": "Barnaby the Bunny was not your average rabbit. While others loved hopping, Barnaby loved balancing giant stacks of kale! 🥬 One sunny afternoon at the Meadow School, a grumpy badger named Boris started wiggling his nose at Barnaby’s snacks. 'That kale looks silly!' Boris grunted, trying to sound tough but accidentally tripping over his own paws. Barnaby didn't feel small or scared. Instead, he giggled. 'It is not silly, Boris, it is nutritious and fun!' Barnaby stood tall, puffed out his fluffy chest, and offered Boris a crunchy leaf. 'If you are grumpy, maybe you need a snack too!' Boris looked surprised, took a bite, and realized kale was actually delicious. He apologized for being pushy, and they ended up hosting a giant vegetable-stacking contest together! 🐰✨ It turns out, kindness is the best way to stand up for yourself.",
+    "moral": "True strength comes from being kind and standing up for what you love with a big smile! 😊🌟",
+    "vocabulary": [
+      {
+        "word": "Nutritious",
+        "meaning": "Healthy and good for your body"
+      },
+      {
+        "word": "Apologized",
+        "meaning": "Said sorry for a mistake"
+      },
+      {
+        "word": "Grumpy",
+        "meaning": "Feeling a little annoyed or in a bad mood"
+      },
+      {
+        "word": "Surprised",
+        "meaning": "Feeling something unexpected happened"
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have a neck but no head, and I wear a cap but have no hair. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A bottle",
+      "explanation": "A bottle has a narrow part called a neck and a lid that we call a cap!"
+    }
   }
 ]
