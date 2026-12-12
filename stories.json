@@ -6594,5 +6594,37 @@
       "answer": "Footsteps",
       "explanation": "Every time you walk, you leave a footprint where your foot used to be!"
     }
+  },
+  {
+    "date": "2026-12-12T00:09:25.313Z",
+    "theme": "standing up to bullies",
+    "story": "Barnaby the Bunny was the smallest fluff-ball in Forest School. 🐰 His big ears were so long that he accidentally tripped over them during hop-scotch! One day, a bouncy Squirrel named Squeaky started saying, 'Hey, your ears are too big for running, Barnaby!' 🐿️ Barnaby felt his cheeks get hot, but he remembered what his mom told him. Instead of feeling sad, he decided to turn the situation into a game! The next time Squeaky made a joke, Barnaby stood tall, flapped his ears like giant wings, and shouted, 'They aren't just for running, they are for flying! Watch this!' Barnaby did a funny, wiggly dance and pretended to take off like a plane. ✈️ The other bunnies started giggling and joined in, flapping their own 'wings.' Squeaky realized that making fun of others wasn't nearly as fun as playing pretend together. Squeaky apologized, and soon everyone was having a blast being 'Aeroplane Bunnies' in the meadow! 🌻 Barnaby learned that having the courage to be himself made everyone else feel brave, too. ✨",
+    "moral": "Your unique traits are your superpower! When you stand tall and stay positive, you turn mean jokes into happy friendships. 🌈",
+    "vocabulary": [
+      {
+        "word": "Courage",
+        "meaning": "Being brave enough to do the right thing even when you feel shy."
+      },
+      {
+        "word": "Unique",
+        "meaning": "Being one of a kind and special in your own way."
+      },
+      {
+        "word": "Superpower",
+        "meaning": "A special talent or skill that makes you feel strong and amazing."
+      },
+      {
+        "word": "Realized",
+        "meaning": "To suddenly understand or notice something clearly."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have keys, but no locks. I have a space, but no room. You can enter, but you can never leave. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A keyboard",
+      "explanation": "A computer keyboard has 'keys' and a 'space bar,' and you can 'enter' data, but you can't walk inside it like a real room!"
+    }
   }
 ]
