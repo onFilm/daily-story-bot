@@ -6658,5 +6658,37 @@
       "answer": "A bottle",
       "explanation": "A bottle has a narrow part called a neck and a lid that we call a cap!"
     }
+  },
+  {
+    "date": "2026-12-13T22:35:13.600Z",
+    "theme": "empathy and kindness",
+    "story": "Barnaby the Bear had a big problem. He tried to bake a blueberry pie for his friends, but he accidentally used salt instead of sugar! 🧂🫐 When his friend Pip the Rabbit took a bite, his face went all wiggly and funny. Instead of laughing, Barnaby felt sad because he saw Pip was disappointed. Barnaby realized that being a good friend meant understanding how Pip felt. He gave Pip a big, cozy bear hug and said, 'I am so sorry, let's make a giant fruit salad instead!' 🍎🍌 They worked together, giggling as they chopped strawberries and peeled oranges. By the time they finished, their tummies were rumbling with excitement. Barnaby learned that when you show empathy, you turn a salty mistake into a sweet memory! ✨🐻",
+    "moral": "True kindness is noticing how your friends feel and helping them smile again! 💖😊",
+    "vocabulary": [
+      {
+        "word": "Empathy",
+        "meaning": "Understanding and sharing how someone else is feeling."
+      },
+      {
+        "word": "Disappointed",
+        "meaning": "Feeling unhappy because something didn't go the way you wanted."
+      },
+      {
+        "word": "Accidentally",
+        "meaning": "Doing something by mistake, without planning to."
+      },
+      {
+        "word": "Cozy",
+        "meaning": "Feeling warm, safe, and comfortable."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I am tall when I am young, and I am short when I am old. I glow with life, but I have no breath. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A candle",
+      "explanation": "When a candle is new, it is tall, but as it burns down to give us light, it gets shorter and shorter!"
+    }
   }
 ]
