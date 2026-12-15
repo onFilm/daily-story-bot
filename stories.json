@@ -6690,5 +6690,37 @@
       "answer": "A candle",
       "explanation": "When a candle is new, it is tall, but as it burns down to give us light, it gets shorter and shorter!"
     }
+  },
+  {
+    "date": "2026-12-15T03:11:00.564Z",
+    "theme": "standing up to bullies",
+    "story": "Barnaby the Bunny was the fluffiest kid in the meadow, but he had a big problem. A grumpy squirrel named Squeaky kept trying to take his favorite clover snack! Squeaky would stand tall, puff out his chest, and say, 'Give me that clover, or I will make a silly face at you!' 🐿️ Barnaby felt a bit nervous, but then he remembered his mom's advice. One day, when Squeaky tried to grab his snack, Barnaby didn't run away. Instead, he stood tall, wiggled his ears, and said in a calm, friendly voice, 'Squeaky, I like to share, but you have to ask nicely. Let’s be friends instead!' 🐰 Squeaky was so surprised that he forgot to be grumpy! He stopped puffing out his chest and apologized. 'I’m sorry, Barnaby,' Squeaky said. 'I just wanted to make a friend.' They ended up having a delicious clover picnic together, and Barnaby learned that being brave doesn't mean being loud—it just means speaking up for yourself with kindness! 🌸✨",
+    "moral": "Kindness and standing up for yourself can turn a grumpy situation into a wonderful new friendship! 🌟",
+    "vocabulary": [
+      {
+        "word": "Meadow",
+        "meaning": "A field filled with soft, green grass and pretty flowers."
+      },
+      {
+        "word": "Nervous",
+        "meaning": "Feeling a little bit worried or shaky inside."
+      },
+      {
+        "word": "Apologized",
+        "meaning": "To say you are sorry for something you did."
+      },
+      {
+        "word": "Delicious",
+        "meaning": "Something that tastes very, very good!"
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have keys, but I cannot open any doors. I have space, but there is no room. You can enter, but you can never leave. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A computer keyboard",
+      "explanation": "It has 'keys' to type letters, a 'space' bar, and an 'enter' key!"
+    }
   }
 ]
