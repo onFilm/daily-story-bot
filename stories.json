@@ -6754,5 +6754,37 @@
       "answer": "A clock",
       "explanation": "A clock has a face with numbers, and two hands that point to the time, but it doesn't have a body to walk around with!"
     }
+  },
+  {
+    "date": "2026-12-16T17:46:25.184Z",
+    "theme": "dealing with cyberbullying",
+    "story": "Barnaby the Bear loved to play his digital drum set online! 🥁 He would share his beats with his forest friends. One day, a grumpy squirrel named Nutty posted a silly comment saying, 'Barnaby’s drums sound like a floppy pancake hitting a puddle!' 🥞 Splash! Barnaby felt a little sad at first. But then, he remembered his Grandma Bear’s advice: 'Don't let a prickly comment pop your bubble of joy!' 🎈 Instead of being sad, Barnaby made a new song called 'The Floppy Pancake Groove.' He added funny splashing sounds and even a silly kazoo solo! 🎺 He posted it back, and all his friends thought it was hilarious. Even Nutty the squirrel giggled and commented, 'Okay, that’s actually pretty catchy!' Barnaby realized that being kind and turning a silly moment into something creative was much better than worrying about one grumpy comment. He kept drumming, and his beats grew even bolder! 🐻🎶✨",
+    "moral": "When someone is unkind online, choose to stay happy and creative instead of letting it bring you down. Kindness and humor are your best superpowers! 🌟😊",
+    "vocabulary": [
+      {
+        "word": "Prickly",
+        "meaning": "Feeling a bit sharp or grumpy, like a hedgehog."
+      },
+      {
+        "word": "Creative",
+        "meaning": "Using your imagination to make something new and fun."
+      },
+      {
+        "word": "Bolder",
+        "meaning": "Being more brave and confident."
+      },
+      {
+        "word": "Digital",
+        "meaning": "Something that exists on computers or the internet."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have keys, but no locks. I have a space, but no room. You can enter, but you can never leave through me. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A computer keyboard",
+      "explanation": "It has keys for typing, a 'space' bar to make spaces between words, and an 'Enter' key, but you don't actually walk through it!"
+    }
   }
 ]
