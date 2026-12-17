@@ -6786,5 +6786,37 @@
       "answer": "A computer keyboard",
       "explanation": "It has keys for typing, a 'space' bar to make spaces between words, and an 'Enter' key, but you don't actually walk through it!"
     }
+  },
+  {
+    "date": "2026-12-17T13:58:14.521Z",
+    "theme": "dealing with cyberbullying",
+    "story": "Barnaby the Bear loved making silly videos of his cooking adventures! 🐻🍳 One day, he posted a video of his 'Super-Duper Banana Pancake Tower.' But then, a grumpy digital squirrel named Squeaky left a comment saying, 'That tower looks like a floppy mountain of mush!' 🐿️💨 Barnaby felt a little sad, but then he remembered his grandpa’s advice: 'Don't let a grumpy guest ruin your sunshine!' Instead of feeling hurt, Barnaby decided to be extra kind. He replied, 'Thanks for the tip, Squeaky! I think I need more syrup to make it sparkle!' ✨ He then added a giant, silly smiley face made of blueberries to his pancakes. Squeaky didn't know what to say! Soon, all of Barnaby's friends cheered for his happy attitude. Barnaby realized that being kind and confident is the best way to turn a grumpy comment into a snack-time party! 🥞🎉",
+    "moral": "When someone is unkind online, choose to shine bright with kindness and confidence instead of letting their words dim your sparkle! 🌟😊",
+    "vocabulary": [
+      {
+        "word": "Confidence",
+        "meaning": "Believing in yourself and your own abilities."
+      },
+      {
+        "word": "Sparkle",
+        "meaning": "To shine or be full of energy and happiness."
+      },
+      {
+        "word": "Attitude",
+        "meaning": "The way you think and feel about things."
+      },
+      {
+        "word": "Digital",
+        "meaning": "Something that exists on computers or the internet."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I am full of holes, but I can still hold a lot of water. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A sponge",
+      "explanation": "A sponge has many tiny holes in it, but it is great at soaking up and holding water to help with cleaning."
+    }
   }
 ]
