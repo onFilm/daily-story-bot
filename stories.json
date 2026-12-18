@@ -6818,5 +6818,37 @@
       "answer": "A sponge",
       "explanation": "A sponge has many tiny holes in it, but it is great at soaking up and holding water to help with cleaning."
     }
+  },
+  {
+    "date": "2026-12-18T13:38:36.038Z",
+    "theme": "standing up to bullies",
+    "story": "Barnaby the Bunny was not very big, but he had a very big heart! 🐰 Every day at Forest School, a grumpy squirrel named Nutty would hop in front of the lunch line and say, 'I am the fastest, so I go first!' Barnaby always felt a little flutter in his tummy, but he knew he had to speak up. One Tuesday, as Nutty pushed to the front, Barnaby stood tall, puffed out his fluffy chest, and said in a calm, clear voice, 'Nutty, we all wait our turn here. It is much more fun to play together when everyone follows the rules!' 🥕 Nutty stopped in his tracks. He looked at Barnaby, then at the rest of the class. Nobody was laughing; they were all nodding! Nutty realized that being bossy wasn't as cool as being kind. He blushed, hopped to the back of the line, and said, 'Sorry, guys. You are right!' From that day on, the forest friends played tag and shared snacks. Barnaby learned that you don't need to be loud or big to stand up for what is fair—you just need a sprinkle of bravery! ✨🌻",
+    "moral": "True strength comes from being kind and speaking up for fairness. When you stand up for what is right, you help everyone become a better friend! 🌟🎈",
+    "vocabulary": [
+      {
+        "word": "Bravery",
+        "meaning": "Showing courage when you feel a little nervous."
+      },
+      {
+        "word": "Fairness",
+        "meaning": "Treating everyone in a way that is right and equal."
+      },
+      {
+        "word": "Flutter",
+        "meaning": "A light, shaky feeling in your tummy when you are excited or nervous."
+      },
+      {
+        "word": "Realized",
+        "meaning": "To suddenly understand something clearly."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have keys, but no locks. I have a space, but no room. You can enter, but you can never leave. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A keyboard",
+      "explanation": "Computer keyboards have 'keys' and a 'space' bar, and an 'enter' button, even though they aren't real doors or locks!"
+    }
   }
 ]
