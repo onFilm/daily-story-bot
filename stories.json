@@ -6850,5 +6850,37 @@
       "answer": "A keyboard",
       "explanation": "Computer keyboards have 'keys' and a 'space' bar, and an 'enter' button, even though they aren't real doors or locks!"
     }
+  },
+  {
+    "date": "2026-12-19T12:56:20.953Z",
+    "theme": "the importance of listening",
+    "story": "Barnaby the Bear had ears as big as dinner plates, but he rarely used them for listening! 🐻 One sunny morning, his friend Penny the Penguin told him, 'Barnaby, please wear your galoshes today! It is going to rain.' Barnaby was too busy humming a catchy tune to hear her. He went out in his favorite fuzzy slippers instead. 🩴 Suddenly—SPLASH! A giant raincloud zoomed over the meadow and started pouring. 🌧️ Barnaby’s slippers turned into soggy sponges! As he squished back home, he saw Penny holding a bright yellow umbrella. She laughed kindly and shared it with him. 'If you listen, you save your toes from getting wet,' she chuckled. Barnaby realized that listening isn't just about being polite; it’s like having a superpower that keeps you dry and prepared! From that day on, he listened to every word with wide eyes and open ears. 👂✨",
+    "moral": "Listening is a superpower that helps us learn and stay prepared for the day! 🌟👂",
+    "vocabulary": [
+      {
+        "word": "Galoshes",
+        "meaning": "Waterproof boots used for rainy weather."
+      },
+      {
+        "word": "Meadow",
+        "meaning": "An open field with lots of grass and wildflowers."
+      },
+      {
+        "word": "Prepared",
+        "meaning": "Ready and able to handle what is coming next."
+      },
+      {
+        "word": "Superpower",
+        "meaning": "A special, amazing ability that someone has."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I am full of holes, yet I can hold water. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A sponge",
+      "explanation": "A sponge has many little tiny holes all over it, which allow it to soak up and hold onto water like a thirsty friend!"
+    }
   }
 ]
