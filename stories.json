@@ -6914,5 +6914,37 @@
       "answer": "A keyboard",
       "explanation": "A computer keyboard has keys to type, a space bar to make spaces between words, and an Enter key, but it is not a building you can walk into!"
     }
+  },
+  {
+    "date": "2026-12-21T16:38:14.889Z",
+    "theme": "taking responsibility",
+    "story": "Barnaby the Bear was a very talented baker, but he was also a bit of a daydreamer! 🐻 One sunny Tuesday, he decided to bake his famous honey-banana muffins for the forest picnic. He gathered his flour, his golden honey, and his yellow bananas. But while he was mixing, a bright blue butterfly zoomed past the window! Barnaby got distracted and forgot to turn off the oven timer. Suddenly—POOF! A little puff of smoke came from the kitchen! 💨 Barnaby rushed over and realized he had forgotten to watch the muffins. He felt quite embarrassed, but instead of hiding, he stood tall. 'I made a mistake, and I am going to fix it!' he declared. He cleaned up the kitchen, apologized to his friends, and baked a fresh, perfect batch. By taking responsibility, Barnaby learned that owning up to a mistake is the fastest way to get things back on track! 🧁✨ Everyone cheered when the delicious, non-burnt muffins arrived at the picnic. It was the best day ever!",
+    "moral": "Taking responsibility means owning your actions and fixing your mistakes with a smile! 🌟✅",
+    "vocabulary": [
+      {
+        "word": "Talented",
+        "meaning": "Being very good at doing something special."
+      },
+      {
+        "word": "Distracted",
+        "meaning": "When your attention is pulled away from what you are doing."
+      },
+      {
+        "word": "Embarrassed",
+        "meaning": "Feeling a little shy or silly because of a mistake."
+      },
+      {
+        "word": "Responsibility",
+        "meaning": "Doing what you are supposed to do and owning your choices."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have a neck but no head, and I wear a cap but have no hair. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A bottle",
+      "explanation": "A bottle has a narrow part called a 'neck' and a lid that we call a 'cap'!"
+    }
   }
 ]
