@@ -6946,5 +6946,37 @@
       "answer": "A bottle",
       "explanation": "A bottle has a narrow part called a 'neck' and a lid that we call a 'cap'!"
     }
+  },
+  {
+    "date": "2026-12-22T14:47:40.299Z",
+    "theme": "forgiving a friend",
+    "story": "Barnaby the Bear and Pip the Squirrel were best friends. They loved playing 'Hide and Acorn' in the park. 🌳 One sunny afternoon, Barnaby accidentally sat on Pip’s favorite glittery rock collection! *CRUNCH!* Oh no! Pip was very upset because his shiny rocks were now sparkly dust. 🎨 Barnaby felt terrible. His tummy did a nervous flip-flop. He apologized with a big, fuzzy bear hug and offered to help Pip find new, even shinier rocks! Pip looked at his sad friend and realized that Barnaby was much more important than any rock. Pip giggled and said, 'Let’s go on a treasure hunt instead!' They spent the rest of the day laughing and finding magical pebbles near the creek. 🌊 Friendship is like a glittery glue that fixes everything!",
+    "moral": "True friends are more important than things, and forgiving each other makes our hearts grow bigger! ❤️✨",
+    "vocabulary": [
+      {
+        "word": "Accidentally",
+        "meaning": "When something happens without you planning it."
+      },
+      {
+        "word": "Apologized",
+        "meaning": "Saying sorry for a mistake you made."
+      },
+      {
+        "word": "Important",
+        "meaning": "Something that means a lot to you or has great value."
+      },
+      {
+        "word": "Realized",
+        "meaning": "To suddenly understand or notice something clearly."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I am tall when I am young, and I am short when I am old. I glow with life but have no heart. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A candle",
+      "explanation": "A candle starts out long and tall, but as it burns down to give us light, it gets shorter and shorter until it disappears!"
+    }
   }
 ]
