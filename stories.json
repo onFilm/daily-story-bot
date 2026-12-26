@@ -7074,5 +7074,37 @@
       "answer": "A bottle",
       "explanation": "A bottle has a long top part called a neck, it doesn't have a human head, and it has a cap to keep things inside!"
     }
+  },
+  {
+    "date": "2026-12-26T13:57:20.711Z",
+    "theme": "resilience after a setback",
+    "story": "Barnaby the Bear had a very big dream. He wanted to win the forest's 'Greatest Pancake Flip' contest! 🥞 Barnaby practiced for weeks. On the day of the contest, he stepped up to the pan with a brave smile. He tossed his pancake high into the air, but oh no! It did a double-flip and landed right on top of his own head like a floppy, golden hat! 🐻 Everyone gasped, and then they giggled. Barnaby felt a little silly, but then he started laughing too! 'Well,' he said, 'I guess I just invented a new game: Pancake-Head-Tag!' 🎩 Instead of giving up, Barnaby wiped his face, grabbed a new pancake, and shouted, 'Round two, here I come!' He flipped it perfectly, and the crowd cheered! Barnaby learned that even if you make a mistake, you can just brush it off and keep trying with a big smile. ✨",
+    "moral": "When things go wrong, just laugh, learn, and try again! Your best effort is always a win. 🌟",
+    "vocabulary": [
+      {
+        "word": "Resilience",
+        "meaning": "Being able to bounce back and keep going after something goes wrong."
+      },
+      {
+        "word": "Contest",
+        "meaning": "A game or competition where people try to win a prize."
+      },
+      {
+        "word": "Perfectly",
+        "meaning": "Doing something exactly right with no mistakes."
+      },
+      {
+        "word": "Invented",
+        "meaning": "To create or think of something for the very first time."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have keys, but no locks. I have a space, but no room. You can enter, but you can never leave. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A computer keyboard",
+      "explanation": "A keyboard has 'keys' for typing, a 'space' bar, and an 'enter' key, but it is just a tool for writing!"
+    }
   }
 ]
