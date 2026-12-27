@@ -7106,5 +7106,37 @@
       "answer": "A computer keyboard",
       "explanation": "A keyboard has 'keys' for typing, a 'space' bar, and an 'enter' key, but it is just a tool for writing!"
     }
+  },
+  {
+    "date": "2026-12-27T14:13:57.066Z",
+    "theme": "dealing with cyberbullying",
+    "story": "Barnaby the Bear loved sharing his digital drawings of honey-loving bees 🐝 on the forest network. One day, a grumpy squirrel named Squeaky sent a comment saying, 'Your drawing looks like a blob of mashed potatoes!' 🥔 Barnaby felt a little bit sad. But then, he remembered his mom's advice: 'If someone is being a grouch online, just hit the mute button and go do something fun!' So, Barnaby decided to be clever. Instead of getting upset, he turned the comment into a joke! He drew a picture of a potato wearing a tiny crown and posted it with a caption: 'My new mascot, King Spud!' 👑 Everyone laughed and cheered for Barnaby's kindness. Squeaky the squirrel felt a bit silly for being grumpy and eventually sent an emoji of a heart 💖. Barnaby realized that his happiness belongs to him, not to what others say in comments! 🎈🌈",
+    "moral": "Your joy is your own! Don't let grumpy comments change your sparkle; choose kindness and laughter instead! ✨😊",
+    "vocabulary": [
+      {
+        "word": "Mascot",
+        "meaning": "a character or object that brings good luck or represents a group."
+      },
+      {
+        "word": "Digital",
+        "meaning": "something that happens on computers, tablets, or phones."
+      },
+      {
+        "word": "Grouch",
+        "meaning": "someone who is in a bad mood or complaining."
+      },
+      {
+        "word": "Clever",
+        "meaning": "being smart and quick at solving problems."
+      }
+    ],
+    "today_puzzle": {
+      "type": "riddle",
+      "question": "I have a screen but no face. I have many apps but I cannot walk. I can talk to your friends, but I don't have a mouth. What am I?"
+    },
+    "today_puzzle_answer": {
+      "answer": "A smartphone",
+      "explanation": "It has a touch screen and apps, and you use it to talk to people, but it is just a clever gadget!"
+    }
   }
 ]
