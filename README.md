@@ -14,7 +14,7 @@ A GitHub Actions based automation system that generates a daily inspirational st
 - **Safe Workflow Execution:** Includes concurrency locking, duplicate same-day run protection (override with `FORCE_RUN`), TypeScript build verification, and secret-based email recipients.
 
 ## Architecture Overview
-- `src/prompt.txt`: Externalized storyteller prompt template.
+- `src/prompt.md`: Externalized Markdown storyteller prompt template.
 - `src/types.ts`: Shared TypeScript interfaces.
 - `src/storage.ts`: Monthly archive loader/saver (`stories/YYYY-MM.json`), HTML escaping, reading-time calculation, and date/age helpers.
 - `src/generateStory.ts`: Gemini API orchestration, anti-repetition selection, placeholder replacement, and strict runtime JSON validation.

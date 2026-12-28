@@ -183,6 +183,11 @@ const RETRY_DELAY_MS = 2000;
     }
 
     const obj = raw as Record<string, unknown>;
+    const title = requireNonEmptyString(obj.title, "title").replace(/[\r\n]+/g, " ");
+    const preheader = requireNonEmptyString(obj.preheader, "preheader").replace(
+      /[\r\n]+/g,
+      " "
+    );
     const story = requireNonEmptyString(obj.story, "story");
     const moral = requireNonEmptyString(obj.moral, "moral");
 
@@ -231,6 +236,8 @@ const RETRY_DELAY_MS = 2000;
     );
 
     return {
+      title,
+      preheader,
       story,
       moral,
       vocabulary,
@@ -269,7 +276,7 @@ const RETRY_DELAY_MS = 2000;
       const puzzleTypeGuide = PUZZLE_TYPE_GUIDES[puzzleType];
       const ageBandGuide = AGE_BAND_GUIDES[ageBand];
 
-      const promptTemplatePath = path.join(__dirname, "prompt.txt");
+      const promptTemplatePath = path.join(__dirname, "prompt.md");
       const promptTemplate = fs.readFileSync(promptTemplatePath, "utf-8");
 
       const protagonistFirstName = protagonist.split(",")[0]?.trim().toLowerCase();

@@ -332,7 +332,7 @@ function renderIndexHtml(): string {
       if (puzzleType !== "all" && pType !== puzzleType) return false;
       if (query) {
         var vocabText = (s.vocabulary || []).map(function (v) { return v.word + " " + v.meaning; }).join(" ");
-        var haystack = [s.theme, s.story, s.moral, vocabText, s.protagonist || "", s.setting || ""].join(" ").toLowerCase();
+        var haystack = [s.title || "", s.preheader || "", s.theme, s.story, s.moral, vocabText, s.protagonist || "", s.setting || ""].join(" ").toLowerCase();
         if (haystack.indexOf(query) === -1) return false;
       }
       return true;
@@ -347,9 +347,12 @@ function renderIndexHtml(): string {
       var card = el("article", "card");
       var header = el("div", "card-header");
       var titleWrap = el("div");
-      titleWrap.appendChild(el("h2", "card-title", s.theme || "Daily Story"));
+      titleWrap.appendChild(el("h2", "card-title", s.title || s.theme || "Daily Story"));
 
       var badges = el("div", "badges");
+      if (s.story_number) {
+        badges.appendChild(el("span", "badge badge-date", "#" + s.story_number));
+      }
       badges.appendChild(el("span", "badge badge-date", (s.date || "").slice(0, 10)));
       var readMins = s.reading_time_minutes || Math.max(1, Math.round((s.story || "").split(/\\s+/).length / 130));
       badges.appendChild(el("span", "badge badge-read", "📖 " + readMins + " min read"));

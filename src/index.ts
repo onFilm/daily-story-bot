@@ -122,6 +122,9 @@ dotenv.config();
         }
 
           function buildEmailHtml(params: {
+            storyNumber: number;
+            title: string;
+            preheader: string;
             theme: string;
             ageBand: string;
             readingTimeMinutes: number;
@@ -133,6 +136,9 @@ dotenv.config();
             weeklyRecapHtml: string;
           }): string {
             const {
+              storyNumber,
+              title,
+              preheader,
               theme,
               ageBand,
               readingTimeMinutes,
@@ -183,6 +189,8 @@ dotenv.config();
               : "";
 
   const storyHtml = formatStoryParagraphs(story);
+  const safeTitle = escapeHtml(title);
+  const safePreheader = escapeHtml(preheader);
   const safeTheme = escapeHtml(theme);
   const safeMoral = escapeHtml(moral);
   const safeAgeBand = escapeHtml(ageBand);
@@ -193,16 +201,18 @@ dotenv.config();
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Your Daily Story</title>
+<title>${safeTitle}</title>
 </head>
 <body style="margin:0;padding:16px;background-color:#f9f9f9;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;line-height:1.6;color:#333333;">
+  <div style="display:none;font-size:1px;color:#f9f9f9;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;">${safePreheader}&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;</div>
   <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="max-width:600px;margin:0 auto;background-color:#ffffff;border-radius:12px;">
     <tr>
       <td style="padding:28px 24px;">
         <div style="text-align:center;border-bottom:2px dashed #eeeeee;padding-bottom:16px;margin-bottom:24px;">
-          <h1 style="margin:0;color:#ff6b6b;font-size:24px;line-height:1.3;">✨ Your Daily Story ✨</h1>
+          <h1 style="margin:0;color:#ff6b6b;font-size:24px;line-height:1.3;">${safeTitle}</h1>
           <p style="margin:6px 0 10px 0;color:#777777;font-style:italic;font-size:15px;">Theme: ${safeTheme}</p>
           <div>
+            <span style="display:inline-block;padding:3px 10px;margin:2px;border-radius:999px;background-color:#fff8e1;color:#b45309;font-size:12px;font-weight:bold;">#️⃣ Story #${storyNumber}</span>
             <span style="display:inline-block;padding:3px 10px;margin:2px;border-radius:999px;background-color:#fff0f0;color:#d64545;font-size:12px;font-weight:bold;">📖 ${readLabel}</span>
             <span style="display:inline-block;padding:3px 10px;margin:2px;border-radius:999px;background-color:#eef5ff;color:#3367d6;font-size:12px;font-weight:bold;">🧒 Ages ${safeAgeBand}</span>
           </div>
@@ -262,11 +272,15 @@ async function main() {
               const history = buildStoryHistory(stories);
 
               // 2. Generate Story
+              const storyNumber = stories.length + 1;
               const result = await generateStory(history, ageBand);
               const readingTimeMinutes = getReadingTimeMinutes(result.story);
 
               const newEntry: StoryEntry = {
                 date: now.toISOString(),
+                story_number: storyNumber,
+                title: result.title,
+                preheader: result.preheader,
                 theme: result.theme,
                 protagonist: result.protagonist,
                 setting: result.setting,
@@ -280,7 +294,7 @@ async function main() {
               };
 
               console.log(
-                `Story and puzzle generated successfully (${readingTimeMinutes} min read, ages ${ageBand}).`
+                `Story #${storyNumber} ("${result.title}") generated successfully (${readingTimeMinutes} min read, ages ${ageBand}).`
               );
 
               // 3. Save to monthly archive if NOT in test mode
@@ -308,7 +322,13 @@ async function main() {
 
               // 5. Set GitHub Actions Environment Variables safely
               if (process.env.GITHUB_ENV) {
+                const emailSubject = sanitizeSingleLineEnvValue(
+                  `📖 Story #${storyNumber}: ${result.title}`
+                );
                 const htmlTemplate = buildEmailHtml({
+                  storyNumber,
+                  title: result.title,
+                  preheader: result.preheader,
                   theme: result.theme,
                   ageBand: result.age_band,
                   readingTimeMinutes,
@@ -324,6 +344,11 @@ async function main() {
                 fs.appendFileSync(
                   process.env.GITHUB_ENV,
                   `theme=${sanitizeSingleLineEnvValue(result.theme)}\n`,
+                  "utf-8"
+                );
+                fs.appendFileSync(
+                  process.env.GITHUB_ENV,
+                  `subject=${emailSubject}\n`,
                   "utf-8"
                 );
                 fs.appendFileSync(process.env.GITHUB_ENV, "story_skipped=false\n", "utf-8");

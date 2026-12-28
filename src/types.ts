@@ -19,6 +19,9 @@ export interface PuzzleAnswer {
 
 export interface StoryEntry {
   date: string;
+  story_number?: number;
+  title?: string;
+  preheader?: string;
   theme: string;
   protagonist?: string;
   setting?: string;
@@ -48,6 +51,8 @@ export interface StoryHistory {
 }
 
 export interface GeneratedStoryResult {
+  title: string;
+  preheader: string;
   theme: string;
   protagonist: string;
   setting: string;
