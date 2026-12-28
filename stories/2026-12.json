@@ -830,5 +830,44 @@
       "answer": "A smartphone",
       "explanation": "It has a touch screen and apps, and you use it to talk to people, but it is just a clever gadget!"
     }
+  },
+  {
+    "date": "2026-12-28T17:29:20.704Z",
+    "story_number": 227,
+    "title": "Cleo and the Cinnamon Pebbles",
+    "preheader": "Join Cleo the magpie in a breezy windmill adventure and solve our fun logic puzzle!",
+    "theme": "embracing your uniqueness",
+    "protagonist": "Cleo, a cheeky magpie who collects shiny pebbles",
+    "setting": "a cozy hillside windmill that grinds cinnamon flour",
+    "age_band": "6-12",
+    "reading_time_minutes": 3,
+    "story": "High up on a sunny green hill sat the coziest windmill in the whole wide world 🌬️. It didn't grind ordinary wheat; instead, it ground sweet, spicy cinnamon flour that made the breeze smell like fresh holiday cookies! 🍪 Inside this wonderful windmill lived Cleo, a very cheeky magpie with glossy black feathers and a giant obsession with shiny things ✨. While other birds collected twigs, Cleo collected tiny glittering glass beads, polished copper buttons, and especially sparkly little pebbles 💎. Cleo's wings were always jingling like a tiny musical band whenever she flew!\n\nOne breezy Tuesday morning, the windmill miller, a kind baker named Bram, announced a grand baking festival 🎉. \"I need everyone to look their absolute finest!\" Bram cheered. Cleo wanted to look her most magnificent, so she decided to glue her absolute favorite collection—twelve glowing, neon-pink pebbles—all over her tail feathers 🦚. She looked dazzling! But when Cleo tried to swoop gracefully into the flour room, a funny disaster struck. Because her tail was so heavy and clunky with pink rocks, every time she tried to fly straight, she looped in big, dizzy circles! 🌀 *Whoosh!* She accidentally zoomed right into a giant sack of cinnamon flour. *Poof!* ☁️\n\nWhen Cleo stepped out, she wasn't a sleek black bird anymore. She was a bright pink, cinnamon-dusted marshmallow creature with wings! 🍡 All the other forest animals gasped and stared. Cleo felt her cheeks grow warm and she tucked her head under her wing, feeling terribly embarrassed. But then, Bram the miller burst into loud, joyful laughter 😂. \"Oh Cleo! You look like a magical strawberry-cinnamon cupcake! I've never seen anything so wonderfully unique!\" \n\nSuddenly, the other animals didn't laugh at her; they cheered and started dusting their own feathers with sparkly sugar and colorful bits of moss to match her style! 🌟 Cleo realized that trying to copy a normal bird was totally boring anyway. Her heavy pink pebble tail made her the coolest, silliest, and most fabulous magpie in the hills. From that day on, Cleo flew proudly, jingling and sparkling wherever she went, showing everyone that standing out is the best way to shine! ✨",
+    "moral": "Your unique quirks are your greatest superpower! Never hide what makes you special just to fit in. 💖",
+    "vocabulary": [
+      {
+        "word": "Obsession",
+        "meaning": "An interest that you think about and love all the time."
+      },
+      {
+        "word": "Magnificent",
+        "meaning": "Extremely beautiful, grand, or impressive."
+      },
+      {
+        "word": "Disaster",
+        "meaning": "A sudden, funny accident or messy situation."
+      },
+      {
+        "word": "Unique",
+        "meaning": "Being the only one of its kind; special and different from everyone else."
+      }
+    ],
+    "today_puzzle": {
+      "type": "logic",
+      "question": "Bram the miller has three magical sacks of flour lined up in a row: Cinnamon, Sugar, and Cocoa. The Cinnamon sack is not beside the Cocoa sack. The Sugar sack is on the far right. Which flour sack is sitting right in the middle?"
+    },
+    "today_puzzle_answer": {
+      "answer": "The Cocoa sack",
+      "explanation": "Since the Sugar sack is on the far right, the other two must be on the left and middle. Because Cinnamon cannot be beside Cocoa, Cinnamon must go on the far left, leaving the Cocoa sack safely in the middle!"
+    }
   }
 ]
