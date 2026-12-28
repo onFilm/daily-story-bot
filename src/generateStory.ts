@@ -247,7 +247,7 @@ const RETRY_DELAY_MS = 2000;
   export async function generateStory(
     history: StoryHistory = {},
       ageBand: AgeBand = "6-12"
-): Promise < GeneratedStoryResult > {
+): Promise<GeneratedStoryResult> {
       const apiKey = process.env.GEMINI_API_KEY;
       if(!apiKey) {
         throw new Error("GEMINI_API_KEY is not set in environment variables");

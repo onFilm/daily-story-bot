@@ -89,9 +89,8 @@ jobs:
           username: ${{ secrets.EMAIL_USERNAME }}
           password: ${{ secrets.EMAIL_PASSWORD }}
           subject: Here is your daily story about "${{ env.theme }}"
-          body: ${{ env.story }}
+          html_body: ${{ env.story }}
           to: ${{ inputs.test_mode == true && secrets.TEST_EMAIL_TO || secrets.EMAIL_TO }}
           bcc: ${{ inputs.test_mode == true && '' || secrets.EMAIL_BCC }}
           convert_markdown: false
-          content_type: text/html
           from: Prajwal Acharya
