@@ -3,7 +3,7 @@
 A GitHub Actions based automation system that generates a daily inspirational story for kids using Google's Gemini API, stores it in a monthly JSON archive, builds a searchable GitHub Pages archive (with flashcards & Read Aloud), and delivers it via email.
 
 ## Features
-- **Kids-Focused AI Stories:** Uses Google's Gemini API (`gemini-3.1-flash-lite` by default) to create engaging, funny, and uplifting stories with configurable age bands (`6-8`, `9-12`, or `6-12`) and an automatic reading-time badge.
+- **Kids-Focused AI Stories:** Uses Google's Gemini API (`gemini-3.5-flash-lite` by default, configurable via `GEMINI_MODEL` with automatic fallback) to create engaging, funny, and uplifting stories with configurable age bands (`6-8`, `9-12`, or `6-12`) and an automatic reading-time badge.
 - **Anti-Repetition Engine:** Rotates through 22 themes, 24 diverse protagonists, 22 imaginative settings, and 5 puzzle types (`riddle`, `logic`, `pattern`, `mystery`, `word`), while feeding recent vocabulary words, puzzle answers, and character names into the prompt as a "do not repeat" list.
 - **Validated Structured Output:** Enforces JSON shape at runtime before persisting or emailing, automatically retrying on malformed responses.
 - **Accurate Daily Brain Teasers:** Reuses yesterday's stored puzzle question, answer, and explanation directly (no LLM regeneration), and schedules today's new puzzle answer for tomorrow's reveal.
@@ -40,7 +40,7 @@ cp .env.example .env
 Edit `.env`:
 ```env
 GEMINI_API_KEY=your_gemini_api_key_here
-GEMINI_MODEL=gemini-3.1-flash-lite
+GEMINI_MODEL=gemini-3.5-flash-lite
 AGE_BAND=6-12
 TEST_MODE=false
 FORCE_RUN=false
@@ -67,7 +67,7 @@ Go to **Settings** → **Secrets and variables** → **Actions** and configure:
   - `EMAIL_BCC`: (Optional) Comma-separated BCC email addresses
   - `TEST_EMAIL_TO`: Email address used when triggering **Test Mode**
 - **Variables (Optional):**
-  - `GEMINI_MODEL`: Defaults to `gemini-3.1-flash-lite`
+  - `GEMINI_MODEL`: Defaults to `gemini-3.5-flash-lite`
   - `AGE_BAND`: Defaults to `6-12` (`6-8`, `9-12`, or `6-12`)
 
 To enable the static archive website, go to **Settings** → **Pages** → **Source** and select **GitHub Actions**.

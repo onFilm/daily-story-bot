@@ -116,6 +116,7 @@ const SETTINGS = [
   "a lively neighborhood ice-skating pond",
 ];
 
+const DEFAULT_FALLBACK_MODEL = "gemini-3.5-flash-lite";
 const MAX_RETRIES = 3;
 const RETRY_DELAY_MS = 2000;
 
@@ -254,14 +255,12 @@ const RETRY_DELAY_MS = 2000;
       }
 
   const genAI = new GoogleGenerativeAI(apiKey);
-      const modelName = process.env.GEMINI_MODEL || "gemini-3.1-flash-lite";
-      const model = genAI.getGenerativeModel({
-        model: modelName,
-        generationConfig: {
-          responseMimeType: "application/json",
-          temperature: 0.95,
-        },
-      });
+      const primaryModelName =
+        process.env.GEMINI_MODEL?.trim() || DEFAULT_FALLBACK_MODEL;
+      const fallbackModelName =
+        primaryModelName !== DEFAULT_FALLBACK_MODEL
+          ? DEFAULT_FALLBACK_MODEL
+          : undefined;
 
       const randomTheme = pickFresh(THEMES, history.recentThemes);
       const protagonist = pickFresh(PROTAGONISTS, history.recentProtagonists);
@@ -302,11 +301,22 @@ const RETRY_DELAY_MS = 2000;
         formatAvoidList(history.recentPuzzleAnswers)
       );
 
-      for(let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
-      try {
-        console.log(
-            `Generating story for theme: "${randomTheme}" | age: "${ageBand}" | protagonist: "${protagonist}" | setting: "${setting}" | puzzle: "${puzzleType}" (Attempt ${attempt}/${MAX_RETRIES})...`
-        );
+      for (let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
+        const activeModelName =
+          attempt === MAX_RETRIES && fallbackModelName
+            ? fallbackModelName
+            : primaryModelName;
+        const model = genAI.getGenerativeModel({
+          model: activeModelName,
+          generationConfig: {
+            responseMimeType: "application/json",
+            temperature: 0.95,
+          },
+        });
+        try {
+          console.log(
+            `Generating story with "${activeModelName}" for theme: "${randomTheme}" | age: "${ageBand}" | protagonist: "${protagonist}" | setting: "${setting}" | puzzle: "${puzzleType}" (Attempt ${attempt}/${MAX_RETRIES})...`
+          );
         const result = await model.generateContent(prompt);
         const response = await result.response;
         const text = response.text();
