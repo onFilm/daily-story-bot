@@ -265,6 +265,27 @@ function renderIndexHtml(): string {
     return node;
   }
 
+  function appendFormattedText(parent, text) {
+    var input = String(text || "");
+    var pattern = /\\*\\*([^\\s*](?:[^*]*[^\\s*])?)\\*\\*|\\*([^\\s*](?:[^*]*[^\\s*])?)\\*/g;
+    var lastIndex = 0;
+    var match;
+    while ((match = pattern.exec(input)) !== null) {
+      if (match.index > lastIndex) {
+        parent.appendChild(document.createTextNode(input.slice(lastIndex, match.index)));
+      }
+      if (match[1] !== undefined) {
+        parent.appendChild(el("strong", "", match[1]));
+      } else if (match[2] !== undefined) {
+        parent.appendChild(el("em", "", match[2]));
+      }
+      lastIndex = pattern.lastIndex;
+    }
+    if (lastIndex < input.length) {
+      parent.appendChild(document.createTextNode(input.slice(lastIndex)));
+    }
+  }
+
   function stopSpeaking() {
     if ("speechSynthesis" in window) {
       window.speechSynthesis.cancel();
@@ -364,7 +385,8 @@ function renderIndexHtml(): string {
       speakBtn.setAttribute("data-speak-btn", "1");
       var storyId = (s.date || "") + "-" + idx;
       speakBtn.addEventListener("click", function () {
-        toggleSpeak(storyId, (s.story || "") + " The moral is: " + (s.moral || ""), speakBtn);
+        var spoken = ((s.story || "") + " The moral is: " + (s.moral || "")).replace(/\\*+/g, "");
+        toggleSpeak(storyId, spoken, speakBtn);
       });
 
       header.appendChild(titleWrap);
@@ -373,13 +395,19 @@ function renderIndexHtml(): string {
 
       var storyDiv = el("div", "story-text");
       String(s.story || "").split(/\\n\\s*\\n/).forEach(function (para) {
-        if (para.trim()) storyDiv.appendChild(el("p", "", para.trim()));
+        if (para.trim()) {
+          var pEl = el("p", "");
+          appendFormattedText(pEl, para.trim());
+          storyDiv.appendChild(pEl);
+        }
       });
       card.appendChild(storyDiv);
 
       var moralBox = el("div", "box box-moral");
       moralBox.appendChild(el("h4", "", "🌟 The Moral"));
-      moralBox.appendChild(el("div", "", s.moral || ""));
+      var moralBody = el("div", "");
+      appendFormattedText(moralBody, s.moral || "");
+      moralBox.appendChild(moralBody);
       card.appendChild(moralBox);
 
       if (Array.isArray(s.vocabulary) && s.vocabulary.length > 0) {

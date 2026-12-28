@@ -97,6 +97,14 @@ dotenv.config();
       };
     }
 
+        function formatInlineMarkdown(raw: string): string {
+          // Escape HTML first so raw markup from the model cannot execute
+          const escaped = escapeHtml(raw);
+          return escaped
+            .replace(/\*\*([^\s*](?:[^*]*[^\s*])?)\*\*/g, "<strong>$1</strong>")
+            .replace(/(^|[^*])\*([^\s*](?:[^*]*[^\s*])?)\*(?!\*)/g, "$1<em>$2</em>");
+        }
+
         function formatStoryParagraphs(story: string): string {
           const paragraphs = story
             .trim()
@@ -106,7 +114,7 @@ dotenv.config();
 
           return paragraphs
             .map((paragraph) => {
-              const safe = escapeHtml(paragraph).replaceAll("\n", "<br>");
+              const safe = formatInlineMarkdown(paragraph).replaceAll("\n", "<br>");
               return `<p style="margin:0 0 14px 0;font-size:16px;line-height:1.7;color:#444444;">${safe}</p>`;
             })
             .join("\n      ");
@@ -158,7 +166,7 @@ dotenv.config();
              ${vocabulary
                 .map(
                   (v) =>
-                    `<li style="margin-bottom:8px;"><strong>${escapeHtml(v.word)}</strong>: ${escapeHtml(v.meaning)}</li>`
+                    `<li style="margin-bottom:8px;"><strong>${escapeHtml(v.word)}</strong>: ${formatInlineMarkdown(v.meaning)}</li>`
                 )
                 .join("")}
            </ul>
@@ -173,9 +181,9 @@ dotenv.config();
               prevAnswer && prevAnswer.toLowerCase() !== "none"
                 ? `<div style="padding:20px;border-radius:8px;margin-bottom:20px;border-left:4px solid #4caf50;background-color:#e8f5e9;">
            <h3 style="margin:0 0 10px 0;color:#1b5e20;font-size:18px;">💡 Yesterday's Reveal</h3>
-           ${prevQuestion ? `<p style="margin:0 0 8px 0;font-size:14px;color:#2e7d32;font-style:italic;"><strong>Question:</strong> ${escapeHtml(prevQuestion)}</p>` : ""}
+           ${prevQuestion ? `<p style="margin:0 0 8px 0;font-size:14px;color:#2e7d32;font-style:italic;"><strong>Question:</strong> ${formatInlineMarkdown(prevQuestion)}</p>` : ""}
            <p style="margin:0 0 6px 0;font-size:15px;color:#1b5e20;"><strong>The Answer:</strong> ${escapeHtml(prevAnswer)} 🎉</p>
-           ${prevExplanation ? `<p style="margin:0;font-size:14px;color:#2e7d32;line-height:1.5;">${escapeHtml(prevExplanation)}</p>` : ""}
+           ${prevExplanation ? `<p style="margin:0;font-size:14px;color:#2e7d32;line-height:1.5;">${formatInlineMarkdown(prevExplanation)}</p>` : ""}
          </div>`
                 : "";
 
@@ -183,7 +191,7 @@ dotenv.config();
               ? `<div style="padding:20px;border-radius:8px;margin-bottom:20px;border-left:4px solid #fbc02d;background-color:#fff9c4;">
          <h3 style="margin:0 0 10px 0;color:#5d4037;font-size:18px;">🧠 Today's Brain Teaser</h3>
          <p style="margin:0 0 6px 0;font-size:13px;color:#795548;text-transform:uppercase;letter-spacing:0.5px;"><strong>Type:</strong> ${escapeHtml(todayPuzzle.type.toUpperCase())}</p>
-         <p style="margin:0 0 10px 0;font-size:15px;color:#333333;line-height:1.6;">${escapeHtml(todayPuzzle.question)}</p>
+         <p style="margin:0 0 10px 0;font-size:15px;color:#333333;line-height:1.6;">${formatInlineMarkdown(todayPuzzle.question)}</p>
          <p style="margin:0;font-size:13px;color:#777777;font-style:italic;">Wait for tomorrow's story to see the answer! 🕵️</p>
        </div>`
               : "";
@@ -192,7 +200,7 @@ dotenv.config();
   const safeTitle = escapeHtml(title);
   const safePreheader = escapeHtml(preheader);
   const safeTheme = escapeHtml(theme);
-  const safeMoral = escapeHtml(moral);
+  const safeMoral = formatInlineMarkdown(moral);
   const safeAgeBand = escapeHtml(ageBand);
   const readLabel = `${readingTimeMinutes} min read`;
 
