@@ -869,5 +869,48 @@
       "answer": "The Cocoa sack",
       "explanation": "Since the Sugar sack is on the far right, the other two must be on the left and middle. Because Cinnamon cannot be beside Cocoa, Cinnamon must go on the far left, leaving the Cocoa sack safely in the middle!"
     }
+  },
+  {
+    "date": "2026-12-29T15:36:42.765Z",
+    "story_number": 228,
+    "title": "Sora and the Super Fluffy Tail",
+    "preheader": "Sora loves his extra-fluffy tail at the beach festival, plus solve a breezy pattern puzzle! 🪁",
+    "theme": "self-acceptance and body positivity",
+    "protagonist": "Sora, a gentle fox who writes poems",
+    "setting": "a sunny beach town during the annual kite festival",
+    "age_band": "6-12",
+    "reading_time_minutes": 3,
+    "story": "Sora was a gentle fox who loved two things: writing rhyming beach poems and watching the rolling ocean waves 🌊. Today was the most exciting day of the year in Sunshell Bay—the Sandy Shores Kite Festival!\n\nBright kites shaped like octopuses and flying stars danced high in the sky 🪁. Everyone was giggling, but Sora felt a tiny bit shy. Sora had an enormous tail. It wasn’t just an ordinary fox tail; it was an ultra-puffy, bouncy cloud of bright orange fur!\n\n'It is far too poofy,' Sora sighed softly to himself. 'Look at Willa the sea turtle. She looks so graceful when she glides over the sand. My tail just knocks over sandcastles!'\n\nSora wanted to look sleek. First, he tried tucking his tail into a big straw sun-hat. POP! The hat shot into the sky like a rocket 🚀. Next, he tried wrapping his fluff in green seaweed to make it look tiny. Bramble the otter strolled over and giggled cheerfully, 'Sora, you look like a walking sushi roll! Why are you hiding your awesome fur?'\n\nBefore Sora could answer with a poem, a mighty gust of wind roared across the dunes 💨. 'Hold onto your strings!' shouted Willa.\n\nUh-oh! The festival’s grand prize kite—a giant rainbow dragon—broke loose! It dipped and twirled wildly, heading straight for Captain Gull's blueberry lemonade stand 🍋. The other beach friends tried to catch the trailing string, but the wind was much too quick.\n\nSora knew he had to help. He took a quick sprint onto the highest sand dune. That was when something peculiar happened! The salty wind blew against Sora’s tail. Instead of knocking him over, his tail acted like a soft, giant parachute! It kept his four paws completely steady on the sand. With a cheerful swish, Sora swung his tail high into the air. SWOOSH!\n\nHis soft fur safely snagged the kite’s trailing ribbon like a fluffy pillow. The kite landed without a single tear! 🌈\n\nEveryone on the beach clapped and cheered. 'Three cheers for Sora’s splendid tail!' shouted Bramble.\n\nSora felt a warm glow inside his chest. He was proud to embrace every single fluffy inch of who he was. He picked up a driftwood stick and wrote right in the warm sand:\n\n'Ears that wiggle, tails that puff,\nEvery body is good enough!' 🦊💛",
+    "moral": "Love your body just the way it is—every part of you is special and wonderful! ✨🦊",
+    "vocabulary": [
+      {
+        "word": "enormous",
+        "meaning": "extremely large in size"
+      },
+      {
+        "word": "graceful",
+        "meaning": "moving in a smooth and lovely way"
+      },
+      {
+        "word": "peculiar",
+        "meaning": "unusual or special in a strange way"
+      },
+      {
+        "word": "splendid",
+        "meaning": "wonderful and very impressive"
+      },
+      {
+        "word": "embrace",
+        "meaning": "to accept or welcome something happily"
+      }
+    ],
+    "today_puzzle": {
+      "type": "pattern",
+      "question": "The beach festival flags follow a fun repeating pattern: 🪁 🐚 🐚 🪁 🐚 🐚 🪁 🐚 🐚 🪁 ___ ? What comes next in the pattern?"
+    },
+    "today_puzzle_answer": {
+      "answer": "🐚 (A seashell)",
+      "explanation": "The pattern repeats one kite followed by two seashells (kite, shell, shell). Right after the kite, the next item must be a seashell!"
+    }
   }
 ]
