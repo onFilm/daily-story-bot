@@ -912,5 +912,44 @@
       "answer": "🐚 (A seashell)",
       "explanation": "The pattern repeats one kite followed by two seashells (kite, shell, shell). Right after the kite, the next item must be a seashell!"
     }
+  },
+  {
+    "date": "2026-12-31T15:03:07.982Z",
+    "story_number": 229,
+    "title": "Kofi and the Hilltop Comet Beat",
+    "preheader": "Join Kofi at the hilltop observatory to discover the value of practice, then solve a colorful lens mystery!",
+    "theme": "the value of hard work",
+    "protagonist": "Kofi, a cheerful young drummer",
+    "setting": "a breezy hilltop observatory full of telescopes",
+    "age_band": "6-12",
+    "reading_time_minutes": 3,
+    "story": "High up on Starlight Ridge, the breezy hilltop observatory gleamed under the wide blue sky. 🔭 Big brass telescopes pointed upward like friendly metallic giraffes, while Kofi bounced along with his favorite wooden drumsticks. Kofi was a cheerful drummer who loved making noise, but today he faced a huge challenge. Dr. Vega, the chief astronomer, had invited him to perform the grand Comet Beat at sunset for the stargazing festival! 🌟\n\nThere was only one problem: Kofi had not practiced at all.\n\n\"Who needs slow, boring practice?\" Kofi laughed, tapping a telescope leg. \"Real talent happens instantly! I will invent a quick shortcut!\"\n\nTo play lightning-fast without doing any work, Kofi tied super-stretchy rubber balls to the ends of his drumsticks. \"Behold, the Bouncy-Beater 3000!\" he declared proudly.\n\nDr. Vega adjusted her glasses with a gentle smile. \"Kofi, real rhythm takes steady diligence. Shortcuts usually lead to a silly mess.\"\n\n\"Watch and learn!\" Kofi cheered. He struck his snare drum with all his might.\n\n*BOING! PING! TOCK!* 🚀\n\nDisaster struck! The drumsticks sprang wildly out of Kofi's hands. They ricocheted off a shiny brass telescope, zipped across the room, knocked over a stack of star maps, and landed with a plop right inside Dr. Vega's fuzzy slippers! What a hilarious clamor! 😹\n\nDr. Vega chuckled and handed the stick back. \"See? Even the brightest stars take time to form. When I want to view a distant constellation, I turn the dials slowly, piece by piece. Your hands need patient practice, too.\"\n\nKofi rubbed his neck and smiled sheepishly. \"You are right, Dr. Vega. No more bouncing tricks.\"\n\nWith two hours left until sunset, Kofi chose to persevere. He sat down on a wooden crate facing the windy hill. He started slowly. *Tap... tap... tap-tap-thump.* 🥁\n\nAt first, his wrists felt tired, and the beat was wobbly. But Kofi stayed focused. He practiced the rhythm once, twice, fifty times. Sweat rolled down his nose, but step by step, his timing became steady and strong.\n\nWhen twilight painted the sky in deep violet, the festival guests gathered. Kofi raised his simple wooden sticks. He did not need gadgets now. His hands moved with crisp confidence.\n\n*Boom-chick-a-boom!* 🎶 The rhythm echoed across the hilltop, energetic and bright! Everyone clapped and danced under the twinkling stars. Kofi beamed with joy, knowing his honest hard work made the music truly shine. 🌠",
+    "moral": "Shortcuts might seem easy, but real skill and true pride come from patient practice and honest hard work! 💪🥁✨",
+    "vocabulary": [
+      {
+        "word": "diligence",
+        "meaning": "working carefully, steadily, and with good effort"
+      },
+      {
+        "word": "clamor",
+        "meaning": "a loud, noisy, and confusing sound"
+      },
+      {
+        "word": "constellation",
+        "meaning": "a group of stars that forms a recognizable pattern in the night sky"
+      },
+      {
+        "word": "persevere",
+        "meaning": "to keep trying and never give up, even when things get tough"
+      }
+    ],
+    "today_puzzle": {
+      "type": "mystery",
+      "question": "Dr. Vega has three colorful lens caps for her hilltop telescopes: Red, Yellow, and Blue. Someone safely borrowed the largest lens cap to cover the giant telescope for tonight's festival. Clue 1: The Blue cap is smaller than the Yellow cap. Clue 2: The Red cap is smaller than the Blue cap. Which colorful lens cap was borrowed for the giant telescope?"
+    },
+    "today_puzzle_answer": {
+      "answer": "The Yellow lens cap",
+      "explanation": "Since Red is smaller than Blue, and Blue is smaller than Yellow, the Yellow cap is the largest of all three!"
+    }
   }
 ]
